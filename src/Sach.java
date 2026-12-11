@@ -9,16 +9,14 @@
  */
 import java.time.LocalDate;
 
-public abstract class Sach {
+public abstract class Sach implements IThanhTien {
     protected String maSach;
     protected LocalDate ngayNhap;
     protected double donGia;
     protected int soLuong;
     protected String nhaXuatBan;
 
-    // Constructor
-    public Sach(String maSach, LocalDate ngayNhap,
-                double donGia, int soLuong, String nhaXuatBan) {
+    public Sach(String maSach, LocalDate ngayNhap, double donGia, int soLuong, String nhaXuatBan) {
         this.maSach = maSach;
         this.ngayNhap = ngayNhap;
         this.donGia = donGia;
@@ -26,7 +24,6 @@ public abstract class Sach {
         this.nhaXuatBan = nhaXuatBan;
     }
 
-    // Getter
     public String getMaSach() {
         return maSach;
     }
@@ -47,7 +44,6 @@ public abstract class Sach {
         return nhaXuatBan;
     }
 
-    // Setter
     public void setMaSach(String maSach) {
         this.maSach = maSach;
     }
@@ -68,10 +64,6 @@ public abstract class Sach {
         this.nhaXuatBan = nhaXuatBan;
     }
 
-    // Phuong thuc truu tuong tinh thanh tien
-    public abstract double thanhTien();
-
-    // Hien thi thong tin chung
     public void hienThi() {
         System.out.println("Ma sach: " + maSach);
         System.out.println("Ngay nhap: " + ngayNhap);
@@ -80,4 +72,3 @@ public abstract class Sach {
         System.out.println("Nha xuat ban: " + nhaXuatBan);
     }
 }
-
